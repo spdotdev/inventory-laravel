@@ -22,8 +22,8 @@ on:
       - 'composer.json'
       - 'composer.lock'
   schedule:
-    # 04:30 UTC daily — catches new CVEs without a manifest change.
-    - cron: '30 4 * * *'
+    # 04:30 UTC every Monday (was daily until 2026-12-02, Actions cost plan) — catches new CVEs without a manifest change.
+    - cron: '30 4 * * 1'
   workflow_dispatch:
 
 permissions:
